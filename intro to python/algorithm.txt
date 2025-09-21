@@ -1,0 +1,6 @@
+algorithm to add 2 numbers
+step 1 start
+step 2 create variables num 1 and num 2
+step 3 add num 1 and num 2 and store it in sum
+step 4 print sum 
+step 5 stop
